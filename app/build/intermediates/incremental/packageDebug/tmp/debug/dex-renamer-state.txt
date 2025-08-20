@@ -1,0 +1,7 @@
+#Wed Aug 20 23:58:55 IST 2025
+base.0=/home/positron/Documents/Projects/widget-app/countdown-widget/app/build/intermediates/dex/debug/mergeProjectDexDebug/0/classes.dex
+base.1=/home/positron/Documents/Projects/widget-app/countdown-widget/app/build/intermediates/dex/debug/mergeProjectDexDebug/12/classes.dex
+path.0=0/classes.dex
+path.1=12/classes.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex

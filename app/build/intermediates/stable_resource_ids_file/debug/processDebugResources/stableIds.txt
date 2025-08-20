@@ -1,0 +1,3 @@
+com.example.countdownwidget:xml/countdown_widget_info = 0x7f030000
+com.example.countdownwidget:layout/countdown_widget = 0x7f020000
+com.example.countdownwidget:id/countdownText = 0x7f010000

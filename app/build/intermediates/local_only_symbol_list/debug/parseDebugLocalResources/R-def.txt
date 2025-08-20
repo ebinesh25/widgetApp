@@ -1,0 +1,5 @@
+R_DEF: Internal format may change without notice
+local
+id countdownText
+layout countdown_widget
+xml countdown_widget_info
