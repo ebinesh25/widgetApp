@@ -5,6 +5,7 @@ import android.appwidget.AppWidgetManager;
 import android.appwidget.AppWidgetProvider;
 import android.content.Context;
 import android.content.Intent;
+import android.view.View;
 import android.widget.RemoteViews;
 
 import java.text.SimpleDateFormat;
@@ -79,14 +80,14 @@ public class CountdownWidget extends AppWidgetProvider {
             }
 
             if (showImage) {
-                views.setViewVisibility(R.id.countdownValue, android.view.View.GONE);
-                views.setViewVisibility(R.id.countdownLabel, android.view.View.GONE);
-                views.setViewVisibility(R.id.specialImage, android.view.View.VISIBLE);
+                views.setViewVisibility(R.id.countdownValue, View.GONE);
+                views.setViewVisibility(R.id.countdownLabel, View.GONE);
+                views.setViewVisibility(R.id.specialImage, View.VISIBLE);
                 views.setImageViewResource(R.id.specialImage, R.drawable.beepo);
             } else {
-                views.setViewVisibility(R.id.countdownValue, android.view.View.VISIBLE);
-                views.setViewVisibility(R.id.countdownLabel, android.view.View.VISIBLE);
-                views.setViewVisibility(R.id.specialImage, android.view.View.GONE);
+                views.setViewVisibility(R.id.countdownValue, View.VISIBLE);
+                views.setViewVisibility(R.id.countdownLabel, View.VISIBLE);
+                views.setViewVisibility(R.id.specialImage, View.GONE);
                 views.setTextViewText(R.id.countdownValue, value);
                 views.setTextViewText(R.id.countdownLabel, label);
             }
@@ -105,7 +106,7 @@ public class CountdownWidget extends AppWidgetProvider {
         } catch (Exception e) {
             views.setTextViewText(R.id.countdownValue, "Error");
             views.setTextViewText(R.id.countdownLabel, "");
-            views.setViewVisibility(R.id.specialImage, android.view.View.GONE);
+            views.setViewVisibility(R.id.specialImage, View.GONE);
             appWidgetManager.updateAppWidget(appWidgetId, views);
         }
     }

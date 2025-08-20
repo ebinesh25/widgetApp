@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.5.0" type="incidents">
+
+    <incident
+        id="MissingClass"
+        severity="error"
+        message="Class referenced in the manifest, `com.example.countdownwidget.MainActivity`, was not found in the project or the libraries">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*manifest*0}"
+            line="20"
+            column="29"
+            startOffset="683"
+            endLine="20"
+            endColumn="42"
+            endOffset="696"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Special Image&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/countdown_widget.xml"
+            line="15"
+            column="9"
+            startOffset="516"
+            endLine="15"
+            endColumn="51"
+            endOffset="558"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/countdown_widget.xml"
+            line="22"
+            column="9"
+            startOffset="740"
+            endLine="22"
+            endColumn="25"
+            endOffset="756"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;DAYS&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/countdown_widget.xml"
+            line="33"
+            column="9"
+            startOffset="1087"
+            endLine="33"
+            endColumn="28"
+            endOffset="1106"/>
+    </incident>
+
+    <incident
+        id="SimpleDateFormat"
+        severity="warning"
+        message="To get local formatting use `getDateInstance()`, `getDateTimeInstance()`, or `getTimeInstance()`, or use `new SimpleDateFormat(String template, Locale locale)` with for example `Locale.US` for ASCII dates.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/countdownwidget/CountdownWidget.java"
+            line="47"
+            column="36"
+            startOffset="1888"
+            endLine="47"
+            endColumn="79"
+            endOffset="1931"/>
+    </incident>
+
+    <incident
+        id="OldTargetApi"
+        severity="warning"
+        message="Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details.">
+        <fix-replace
+            description="Update targetSdkVersion to 35"
+            oldString="34"
+            replacement="35"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="12"
+            column="9"
+            startOffset="217"
+            endLine="12"
+            endColumn="21"
+            endOffset="229"/>
+    </incident>
+
+    <incident
+        id="IconLocation"
+        severity="warning"
+        message="Found bitmap drawable `res/drawable/beepo.jpg` in densityless folder">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/drawable/beepo.jpg"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@android:color/black` with a theme that also paints a background (inferred theme is `@android:style/Theme.DeviceDefault`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/countdown_widget.xml"
+            line="4"
+            column="5"
+            startOffset="158"
+            endLine="4"
+            endColumn="46"
+            endOffset="199"/>
+    </incident>
+
+</incidents>
