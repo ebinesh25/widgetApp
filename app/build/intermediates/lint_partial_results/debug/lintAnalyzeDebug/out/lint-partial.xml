@@ -3,9 +3,6 @@
     <map id="UnsafeIntentLaunch">
             <map id="unprotected">
                 <entry
-                    name="com.example.countdownwidget.MainActivity"
-                    boolean="true"/>
-                <entry
                     name="com.example.countdownwidget.CountdownWidget"
                     boolean="true"/>
             </map>

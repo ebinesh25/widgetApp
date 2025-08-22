@@ -2,20 +2,6 @@
 <incidents format="6" by="lint 8.5.0" type="incidents">
 
     <incident
-        id="MissingClass"
-        severity="error"
-        message="Class referenced in the manifest, `com.example.countdownwidget.MainActivity`, was not found in the project or the libraries">
-        <location
-            file="${:app*debug*MAIN*sourceProvider*0*manifest*0}"
-            line="20"
-            column="29"
-            startOffset="683"
-            endLine="20"
-            endColumn="42"
-            endOffset="696"/>
-    </incident>
-
-    <incident
         id="HardcodedText"
         severity="warning"
         message="Hardcoded string &quot;Special Image&quot;, should use `@string` resource">

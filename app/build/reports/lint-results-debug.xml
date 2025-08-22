@@ -2,24 +2,6 @@
 <issues format="6" by="lint 8.5.0">
 
     <issue
-        id="MissingClass"
-        severity="Error"
-        message="Class referenced in the manifest, `com.example.countdownwidget.MainActivity`, was not found in the project or the libraries"
-        category="Correctness"
-        priority="8"
-        summary="Missing registered class"
-        explanation="If a class is referenced in the manifest or in a layout file, it must also exist in the project (or in one of the libraries included by the project. This check helps uncover typos in registration names, or attempts to rename or move classes without updating the XML references properly."
-        url="https://developer.android.com/guide/topics/manifest/manifest-intro.html"
-        urls="https://developer.android.com/guide/topics/manifest/manifest-intro.html"
-        errorLine1="    &lt;activity android:name=&quot;.MainActivity&quot; android:exported=&quot;true&quot;>"
-        errorLine2="                            ~~~~~~~~~~~~~">
-        <location
-            file="/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml"
-            line="20"
-            column="29"/>
-    </issue>
-
-    <issue
         id="OldTargetApi"
         severity="Warning"
         message="Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details."

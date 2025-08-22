@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:1:1-28:12
-INJECTED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:1:1-28:12
-INJECTED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:1:1-28:12
-INJECTED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:1:1-28:12
+ADDED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:1:1-21:12
+INJECTED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:1:1-21:12
+INJECTED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:1:1-21:12
+INJECTED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:1:1-21:12
 	package
 		INJECTED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml
 	android:versionName
@@ -13,8 +13,8 @@ INJECTED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/
 	xmlns:android
 		ADDED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:1:11-69
 application
-ADDED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:3:5-27:19
-INJECTED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:3:5-27:19
+ADDED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:3:5-20:19
+INJECTED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:3:5-20:19
 	android:extractNativeLibs
 		INJECTED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml
 	android:supportsRtl
@@ -43,22 +43,6 @@ ADDED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src
 		ADDED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:17:17-62
 	android:name
 		ADDED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:16:17-58
-activity#com.example.countdownwidget.MainActivity
-ADDED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:20:5-25:20
-	android:exported
-		ADDED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:20:44-67
-	android:name
-		ADDED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:20:15-43
-intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:21:13-24:29
-action#android.intent.action.MAIN
-ADDED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:22:17-69
-	android:name
-		ADDED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:22:25-66
-category#android.intent.category.LAUNCHER
-ADDED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:23:17-77
-	android:name
-		ADDED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:23:27-74
 uses-sdk
 INJECTED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml

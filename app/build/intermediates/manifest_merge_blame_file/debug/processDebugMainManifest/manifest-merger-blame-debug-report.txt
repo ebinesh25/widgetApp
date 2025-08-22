@@ -9,7 +9,7 @@
 9        android:targetSdkVersion="34" />
 10
 11    <application
-11-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:3:5-27:19
+11-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:3:5-20:19
 12        android:allowBackup="true"
 12-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:5:9-35
 13        android:debuggable="true"
@@ -40,24 +40,6 @@
 27                android:resource="@xml/countdown_widget_info" />
 27-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:17:17-62
 28        </receiver>
-29
-30        <activity
-30-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:20:5-25:20
-31            android:name="com.example.countdownwidget.MainActivity"
-31-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:20:15-43
-32            android:exported="true" >
-32-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:20:44-67
-33            <intent-filter>
-33-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:21:13-24:29
-34                <action android:name="android.intent.action.MAIN" />
-34-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:22:17-69
-34-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:22:25-66
-35
-36                <category android:name="android.intent.category.LAUNCHER" />
-36-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:23:17-77
-36-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:23:27-74
-37            </intent-filter>
-38        </activity>
-39    </application>
-40
-41</manifest>
+29    </application>
+30
+31</manifest>
