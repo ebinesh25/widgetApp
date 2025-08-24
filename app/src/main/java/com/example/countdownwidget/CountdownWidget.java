@@ -15,6 +15,7 @@ import java.util.TimeZone;
 import com.example.countdownwidget.R;
 
 public class CountdownWidget extends AppWidgetProvider {
+
     private static final String START_DATE = "2022-06-17 13:34:00";
     private static final String ACTION_TOGGLE = "com.example.countdownwidget.ACTION_TOGGLE";
     private static final String EXTRA_VIEW_MODE = "viewMode";
