@@ -1,7 +1,0 @@
-com.example.countdownwidget.app-pngs-0 /home/positron/Documents/Projects/widget-app/countdown-widget/app/build/generated/res/pngs/release
-com.example.countdownwidget.app-resValues-1 /home/positron/Documents/Projects/widget-app/countdown-widget/app/build/generated/res/resValues/release
-com.example.countdownwidget.app-packageReleaseResources-2 /home/positron/Documents/Projects/widget-app/countdown-widget/app/build/intermediates/incremental/release/packageReleaseResources/merged.dir
-com.example.countdownwidget.app-packageReleaseResources-3 /home/positron/Documents/Projects/widget-app/countdown-widget/app/build/intermediates/incremental/release/packageReleaseResources/stripped.dir
-com.example.countdownwidget.app-release-4 /home/positron/Documents/Projects/widget-app/countdown-widget/app/build/intermediates/merged_res/release/mergeReleaseResources
-com.example.countdownwidget.app-main-5 /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/res
-com.example.countdownwidget.app-release-6 /home/positron/Documents/Projects/widget-app/countdown-widget/app/src/release/res

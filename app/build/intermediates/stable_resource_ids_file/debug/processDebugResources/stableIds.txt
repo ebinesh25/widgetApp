@@ -1,6 +1,0 @@
-com.example.countdownwidget:layout/countdown_widget = 0x7f030000
-com.example.countdownwidget:id/countdownValue = 0x7f020001
-com.example.countdownwidget:id/countdownLabel = 0x7f020000
-com.example.countdownwidget:id/specialImage = 0x7f020002
-com.example.countdownwidget:xml/countdown_widget_info = 0x7f040000
-com.example.countdownwidget:drawable/beepo = 0x7f010000

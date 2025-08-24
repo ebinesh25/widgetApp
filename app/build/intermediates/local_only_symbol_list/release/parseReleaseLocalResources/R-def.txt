@@ -1,8 +1,0 @@
-R_DEF: Internal format may change without notice
-local
-drawable beepo
-id countdownLabel
-id countdownValue
-id specialImage
-layout countdown_widget
-xml countdown_widget_info

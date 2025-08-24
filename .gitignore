@@ -3,6 +3,7 @@
 build/
 .gradle/nb-cache/
 
+
 # Local configuration file (sdk path, etc)
 local.properties
 
