@@ -7,6 +7,8 @@ import android.content.Context;
 import android.content.Intent;
 import android.view.View;
 import android.widget.RemoteViews;
+import android.graphics.Color;
+import android.preference.PreferenceManager;
 
 import java.text.SimpleDateFormat;
 import java.util.Date;
@@ -18,6 +20,7 @@ public class CountdownWidget extends AppWidgetProvider {
     private static final String START_DATE = "2022-06-17 13:34:00";
     private static final String ACTION_TOGGLE = "com.example.countdownwidget.ACTION_TOGGLE";
     private static final String EXTRA_VIEW_MODE = "viewMode";
+    private static final String PREF_OPACITY = "widget_bg_opacity";
     // 0 = days, 1 = hours, 2 = minutes, 3 = seconds, 4 = image
 
 
@@ -79,6 +82,11 @@ public class CountdownWidget extends AppWidgetProvider {
                     break;
             }
 
+            // Get opacity preference
+            int opacity = PreferenceManager.getDefaultSharedPreferences(context).getInt(PREF_OPACITY, 180);
+            int bgColor = Color.argb(opacity, 0, 0, 0); // Black with user alpha
+            views.setInt(R.id.widgetRoot, "setBackgroundColor", bgColor);
+
             if (showImage) {
                 views.setViewVisibility(R.id.countdownValue, View.GONE);
                 views.setViewVisibility(R.id.countdownLabel, View.GONE);
@@ -95,7 +103,9 @@ public class CountdownWidget extends AppWidgetProvider {
             // Set up toggle intent
             Intent intent = new Intent(context, CountdownWidget.class);
             intent.setAction(ACTION_TOGGLE);
+            // find which widget
             intent.putExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, appWidgetId);
+            // find which mode it is in
             intent.putExtra(EXTRA_VIEW_MODE, viewMode);
             PendingIntent pendingIntent = PendingIntent.getBroadcast(context, appWidgetId, intent, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
             views.setOnClickPendingIntent(R.id.countdownValue, pendingIntent);

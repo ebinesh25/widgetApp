@@ -3,6 +3,10 @@ local
 drawable beepo
 id countdownLabel
 id countdownValue
+id opacitySeekBar
+id opacityValue
 id specialImage
+id widgetRoot
+layout activity_widget_settings
 layout countdown_widget
 xml countdown_widget_info

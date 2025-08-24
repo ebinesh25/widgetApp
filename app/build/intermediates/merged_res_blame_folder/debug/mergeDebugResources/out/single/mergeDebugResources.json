@@ -1,14 +1,18 @@
 [
     {
-        "merged": "com.example.countdownwidget.app-debug-4:/drawable_beepo.jpg.flat",
-        "source": "com.example.countdownwidget.app-main-6:/drawable/beepo.jpg"
+        "merged": "com.example.countdownwidget.app-debug-39:/xml_countdown_widget_info.xml.flat",
+        "source": "com.example.countdownwidget.app-main-41:/xml/countdown_widget_info.xml"
     },
     {
-        "merged": "com.example.countdownwidget.app-debug-4:/xml_countdown_widget_info.xml.flat",
-        "source": "com.example.countdownwidget.app-main-6:/xml/countdown_widget_info.xml"
+        "merged": "com.example.countdownwidget.app-debug-39:/layout_activity_widget_settings.xml.flat",
+        "source": "com.example.countdownwidget.app-main-41:/layout/activity_widget_settings.xml"
     },
     {
-        "merged": "com.example.countdownwidget.app-debug-4:/layout_countdown_widget.xml.flat",
-        "source": "com.example.countdownwidget.app-main-6:/layout/countdown_widget.xml"
+        "merged": "com.example.countdownwidget.app-debug-39:/layout_countdown_widget.xml.flat",
+        "source": "com.example.countdownwidget.app-main-41:/layout/countdown_widget.xml"
+    },
+    {
+        "merged": "com.example.countdownwidget.app-debug-39:/drawable_beepo.jpg.flat",
+        "source": "com.example.countdownwidget.app-main-41:/drawable/beepo.jpg"
     }
 ]
