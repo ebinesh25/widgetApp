@@ -4,4 +4,5 @@
     android:updatePeriodMillis="1000"
     android:initialLayout="@layout/countdown_widget"
     android:resizeMode="horizontal|vertical"
-    android:widgetCategory="home_screen"/>
+    android:widgetCategory="home_screen"
+    android:configure=".WidgetConfigActivity"/>

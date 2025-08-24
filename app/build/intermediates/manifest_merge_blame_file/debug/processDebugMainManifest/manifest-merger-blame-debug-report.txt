@@ -8,130 +8,168 @@
 8        android:minSdkVersion="24"
 9        android:targetSdkVersion="34" />
 10
-11    <permission
-11-->[androidx.core:core:1.12.0] /home/positron/.gradle/caches/transforms-4/d323120300cd2c7585ae3145dfb6cb87/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
-12        android:name="com.example.countdownwidget.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-12-->[androidx.core:core:1.12.0] /home/positron/.gradle/caches/transforms-4/d323120300cd2c7585ae3145dfb6cb87/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
-13        android:protectionLevel="signature" />
-13-->[androidx.core:core:1.12.0] /home/positron/.gradle/caches/transforms-4/d323120300cd2c7585ae3145dfb6cb87/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
-14
-15    <uses-permission android:name="com.example.countdownwidget.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
-15-->[androidx.core:core:1.12.0] /home/positron/.gradle/caches/transforms-4/d323120300cd2c7585ae3145dfb6cb87/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
-15-->[androidx.core:core:1.12.0] /home/positron/.gradle/caches/transforms-4/d323120300cd2c7585ae3145dfb6cb87/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
-16
-17    <application
-17-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:3:5-20:19
-18        android:allowBackup="true"
-18-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:5:9-35
-19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-19-->[androidx.core:core:1.12.0] /home/positron/.gradle/caches/transforms-4/d323120300cd2c7585ae3145dfb6cb87/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
-20        android:debuggable="true"
-21        android:extractNativeLibs="false"
-22        android:label="Countdown Widget"
-22-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:4:9-41
-23        android:supportsRtl="true"
-23-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:6:9-35
-24        android:theme="@android:style/Theme.DeviceDefault" >
-24-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:7:9-59
-25        <receiver
-25-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:9:9-18:20
-26            android:name="com.example.countdownwidget.CountdownWidget"
-26-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:9:19-50
-27            android:exported="true" >
-27-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:10:13-36
-28            <intent-filter>
-28-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:11:13-13:29
-29                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
-29-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:12:17-83
-29-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:12:25-81
-30            </intent-filter>
-31
-32            <meta-data
-32-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:15:13-17:65
-33                android:name="android.appwidget.provider"
-33-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:16:17-58
-34                android:resource="@xml/countdown_widget_info" />
-34-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:17:17-62
-35        </receiver>
-36
-37        <provider
-37-->[androidx.emoji2:emoji2:1.2.0] /home/positron/.gradle/caches/transforms-4/51b689a0be64552815bc89e805377c7d/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
-38            android:name="androidx.startup.InitializationProvider"
-38-->[androidx.emoji2:emoji2:1.2.0] /home/positron/.gradle/caches/transforms-4/51b689a0be64552815bc89e805377c7d/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
-39            android:authorities="com.example.countdownwidget.androidx-startup"
-39-->[androidx.emoji2:emoji2:1.2.0] /home/positron/.gradle/caches/transforms-4/51b689a0be64552815bc89e805377c7d/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
-40            android:exported="false" >
-40-->[androidx.emoji2:emoji2:1.2.0] /home/positron/.gradle/caches/transforms-4/51b689a0be64552815bc89e805377c7d/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
-41            <meta-data
-41-->[androidx.emoji2:emoji2:1.2.0] /home/positron/.gradle/caches/transforms-4/51b689a0be64552815bc89e805377c7d/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
-42                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-42-->[androidx.emoji2:emoji2:1.2.0] /home/positron/.gradle/caches/transforms-4/51b689a0be64552815bc89e805377c7d/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
-43                android:value="androidx.startup" />
-43-->[androidx.emoji2:emoji2:1.2.0] /home/positron/.gradle/caches/transforms-4/51b689a0be64552815bc89e805377c7d/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
-44            <meta-data
-44-->[androidx.lifecycle:lifecycle-process:2.6.1] /home/positron/.gradle/caches/transforms-4/a884dd1346ef0580d323e9cacbe3ef52/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:29:13-31:52
-45                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-45-->[androidx.lifecycle:lifecycle-process:2.6.1] /home/positron/.gradle/caches/transforms-4/a884dd1346ef0580d323e9cacbe3ef52/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:30:17-78
-46                android:value="androidx.startup" />
-46-->[androidx.lifecycle:lifecycle-process:2.6.1] /home/positron/.gradle/caches/transforms-4/a884dd1346ef0580d323e9cacbe3ef52/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:31:17-49
-47            <meta-data
-47-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
-48                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-48-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
-49                android:value="androidx.startup" />
-49-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
-50        </provider>
+11    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+11-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:2:5-80
+11-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:2:22-77
+12    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+12-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:3:5-76
+12-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:3:22-73
+13
+14    <permission
+14-->[androidx.core:core:1.12.0] /home/positron/.gradle/caches/transforms-4/d323120300cd2c7585ae3145dfb6cb87/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+15        android:name="com.example.countdownwidget.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+15-->[androidx.core:core:1.12.0] /home/positron/.gradle/caches/transforms-4/d323120300cd2c7585ae3145dfb6cb87/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+16        android:protectionLevel="signature" />
+16-->[androidx.core:core:1.12.0] /home/positron/.gradle/caches/transforms-4/d323120300cd2c7585ae3145dfb6cb87/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+17
+18    <uses-permission android:name="com.example.countdownwidget.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+18-->[androidx.core:core:1.12.0] /home/positron/.gradle/caches/transforms-4/d323120300cd2c7585ae3145dfb6cb87/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+18-->[androidx.core:core:1.12.0] /home/positron/.gradle/caches/transforms-4/d323120300cd2c7585ae3145dfb6cb87/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+19
+20    <application
+20-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:5:5-34:19
+21        android:allowBackup="true"
+21-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:7:9-35
+22        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+22-->[androidx.core:core:1.12.0] /home/positron/.gradle/caches/transforms-4/d323120300cd2c7585ae3145dfb6cb87/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+23        android:debuggable="true"
+24        android:extractNativeLibs="false"
+25        android:label="Countdown Widget"
+25-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:6:9-41
+26        android:supportsRtl="true"
+26-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:8:9-35
+27        android:theme="@android:style/Theme.DeviceDefault" >
+27-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:9:9-59
+28        <activity
+28-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:11:9-16:20
+29            android:name="com.example.countdownwidget.MainActivity"
+29-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:11:19-47
+30            android:exported="true" >
+30-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:11:48-71
+31            <intent-filter>
+31-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:12:13-15:29
+32                <action android:name="android.intent.action.MAIN" />
+32-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:13:17-69
+32-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:13:25-66
+33
+34                <category android:name="android.intent.category.LAUNCHER" />
+34-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:14:17-77
+34-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:14:27-74
+35            </intent-filter>
+36        </activity>
+37        <activity
+37-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:18:9-22:20
+38            android:name="com.example.countdownwidget.WidgetConfigActivity"
+38-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:18:19-55
+39            android:exported="true" >
+39-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:18:56-79
+40            <intent-filter>
+40-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:19:13-21:29
+41                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+41-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:20:17-86
+41-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:20:25-84
+42            </intent-filter>
+43        </activity>
+44
+45        <receiver
+45-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:24:9-33:20
+46            android:name="com.example.countdownwidget.CountdownWidget"
+46-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:24:19-50
+47            android:exported="true" >
+47-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:25:13-36
+48            <intent-filter>
+48-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:26:13-28:29
+49                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+49-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:27:17-83
+49-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:27:25-81
+50            </intent-filter>
 51
-52        <uses-library
-52-->[androidx.window:window:1.0.0] /home/positron/.gradle/caches/transforms-4/5e8c17ef1e9c3f26e7491690c3e279fc/transformed/jetified-window-1.0.0/AndroidManifest.xml:25:9-27:40
-53            android:name="androidx.window.extensions"
-53-->[androidx.window:window:1.0.0] /home/positron/.gradle/caches/transforms-4/5e8c17ef1e9c3f26e7491690c3e279fc/transformed/jetified-window-1.0.0/AndroidManifest.xml:26:13-54
-54            android:required="false" />
-54-->[androidx.window:window:1.0.0] /home/positron/.gradle/caches/transforms-4/5e8c17ef1e9c3f26e7491690c3e279fc/transformed/jetified-window-1.0.0/AndroidManifest.xml:27:13-37
-55        <uses-library
-55-->[androidx.window:window:1.0.0] /home/positron/.gradle/caches/transforms-4/5e8c17ef1e9c3f26e7491690c3e279fc/transformed/jetified-window-1.0.0/AndroidManifest.xml:28:9-30:40
-56            android:name="androidx.window.sidecar"
-56-->[androidx.window:window:1.0.0] /home/positron/.gradle/caches/transforms-4/5e8c17ef1e9c3f26e7491690c3e279fc/transformed/jetified-window-1.0.0/AndroidManifest.xml:29:13-51
-57            android:required="false" />
-57-->[androidx.window:window:1.0.0] /home/positron/.gradle/caches/transforms-4/5e8c17ef1e9c3f26e7491690c3e279fc/transformed/jetified-window-1.0.0/AndroidManifest.xml:30:13-37
-58
-59        <receiver
-59-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
-60            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-60-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
-61            android:directBootAware="false"
-61-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
-62            android:enabled="true"
-62-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
-63            android:exported="true"
-63-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
-64            android:permission="android.permission.DUMP" >
-64-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
-65            <intent-filter>
-65-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
-66                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-66-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
-66-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
-67            </intent-filter>
-68            <intent-filter>
-68-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
-69                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-69-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
-69-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
-70            </intent-filter>
-71            <intent-filter>
-71-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
-72                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-72-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
-72-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
-73            </intent-filter>
-74            <intent-filter>
-74-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
-75                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-75-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
-75-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
-76            </intent-filter>
-77        </receiver>
-78    </application>
-79
-80</manifest>
+52            <meta-data
+52-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:30:13-32:65
+53                android:name="android.appwidget.provider"
+53-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:31:17-58
+54                android:resource="@xml/countdown_widget_info" />
+54-->/home/positron/Documents/Projects/widget-app/countdown-widget/app/src/main/AndroidManifest.xml:32:17-62
+55        </receiver>
+56
+57        <provider
+57-->[androidx.emoji2:emoji2:1.2.0] /home/positron/.gradle/caches/transforms-4/51b689a0be64552815bc89e805377c7d/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+58            android:name="androidx.startup.InitializationProvider"
+58-->[androidx.emoji2:emoji2:1.2.0] /home/positron/.gradle/caches/transforms-4/51b689a0be64552815bc89e805377c7d/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+59            android:authorities="com.example.countdownwidget.androidx-startup"
+59-->[androidx.emoji2:emoji2:1.2.0] /home/positron/.gradle/caches/transforms-4/51b689a0be64552815bc89e805377c7d/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+60            android:exported="false" >
+60-->[androidx.emoji2:emoji2:1.2.0] /home/positron/.gradle/caches/transforms-4/51b689a0be64552815bc89e805377c7d/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+61            <meta-data
+61-->[androidx.emoji2:emoji2:1.2.0] /home/positron/.gradle/caches/transforms-4/51b689a0be64552815bc89e805377c7d/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+62                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+62-->[androidx.emoji2:emoji2:1.2.0] /home/positron/.gradle/caches/transforms-4/51b689a0be64552815bc89e805377c7d/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+63                android:value="androidx.startup" />
+63-->[androidx.emoji2:emoji2:1.2.0] /home/positron/.gradle/caches/transforms-4/51b689a0be64552815bc89e805377c7d/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+64            <meta-data
+64-->[androidx.lifecycle:lifecycle-process:2.6.1] /home/positron/.gradle/caches/transforms-4/a884dd1346ef0580d323e9cacbe3ef52/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:29:13-31:52
+65                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+65-->[androidx.lifecycle:lifecycle-process:2.6.1] /home/positron/.gradle/caches/transforms-4/a884dd1346ef0580d323e9cacbe3ef52/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:30:17-78
+66                android:value="androidx.startup" />
+66-->[androidx.lifecycle:lifecycle-process:2.6.1] /home/positron/.gradle/caches/transforms-4/a884dd1346ef0580d323e9cacbe3ef52/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:31:17-49
+67            <meta-data
+67-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+68                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+68-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+69                android:value="androidx.startup" />
+69-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+70        </provider>
+71
+72        <uses-library
+72-->[androidx.window:window:1.0.0] /home/positron/.gradle/caches/transforms-4/5e8c17ef1e9c3f26e7491690c3e279fc/transformed/jetified-window-1.0.0/AndroidManifest.xml:25:9-27:40
+73            android:name="androidx.window.extensions"
+73-->[androidx.window:window:1.0.0] /home/positron/.gradle/caches/transforms-4/5e8c17ef1e9c3f26e7491690c3e279fc/transformed/jetified-window-1.0.0/AndroidManifest.xml:26:13-54
+74            android:required="false" />
+74-->[androidx.window:window:1.0.0] /home/positron/.gradle/caches/transforms-4/5e8c17ef1e9c3f26e7491690c3e279fc/transformed/jetified-window-1.0.0/AndroidManifest.xml:27:13-37
+75        <uses-library
+75-->[androidx.window:window:1.0.0] /home/positron/.gradle/caches/transforms-4/5e8c17ef1e9c3f26e7491690c3e279fc/transformed/jetified-window-1.0.0/AndroidManifest.xml:28:9-30:40
+76            android:name="androidx.window.sidecar"
+76-->[androidx.window:window:1.0.0] /home/positron/.gradle/caches/transforms-4/5e8c17ef1e9c3f26e7491690c3e279fc/transformed/jetified-window-1.0.0/AndroidManifest.xml:29:13-51
+77            android:required="false" />
+77-->[androidx.window:window:1.0.0] /home/positron/.gradle/caches/transforms-4/5e8c17ef1e9c3f26e7491690c3e279fc/transformed/jetified-window-1.0.0/AndroidManifest.xml:30:13-37
+78
+79        <receiver
+79-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+80            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+80-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+81            android:directBootAware="false"
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+82            android:enabled="true"
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+83            android:exported="true"
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+84            android:permission="android.permission.DUMP" >
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+85            <intent-filter>
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+86                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+87            </intent-filter>
+88            <intent-filter>
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+89                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+90            </intent-filter>
+91            <intent-filter>
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+92                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+93            </intent-filter>
+94            <intent-filter>
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+95                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/positron/.gradle/caches/transforms-4/4e472411108df6288511678eab1b4f0c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+96            </intent-filter>
+97        </receiver>
+98    </application>
+99
+100</manifest>

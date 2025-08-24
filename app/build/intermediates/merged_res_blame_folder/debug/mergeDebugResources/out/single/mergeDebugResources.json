@@ -1,5 +1,13 @@
 [
     {
+        "merged": "com.example.countdownwidget.app-debug-39:/mipmap_ic_launcher.xml.flat",
+        "source": "com.example.countdownwidget.app-main-41:/mipmap/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.countdownwidget.app-debug-39:/layout_activity_main.xml.flat",
+        "source": "com.example.countdownwidget.app-main-41:/layout/activity_main.xml"
+    },
+    {
         "merged": "com.example.countdownwidget.app-debug-39:/xml_countdown_widget_info.xml.flat",
         "source": "com.example.countdownwidget.app-main-41:/xml/countdown_widget_info.xml"
     },
@@ -10,6 +18,10 @@
     {
         "merged": "com.example.countdownwidget.app-debug-39:/layout_countdown_widget.xml.flat",
         "source": "com.example.countdownwidget.app-main-41:/layout/countdown_widget.xml"
+    },
+    {
+        "merged": "com.example.countdownwidget.app-debug-39:/layout_activity_widget_config.xml.flat",
+        "source": "com.example.countdownwidget.app-main-41:/layout/activity_widget_config.xml"
     },
     {
         "merged": "com.example.countdownwidget.app-debug-39:/drawable_beepo.jpg.flat",
